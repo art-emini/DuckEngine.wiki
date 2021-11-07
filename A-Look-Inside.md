@@ -1,4 +1,4 @@
-# DuckEngine | A Look Inside
+# DuckEngine Wiki | A Look Inside
 
 ## Start Sequence
 
