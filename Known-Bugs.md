@@ -1,3 +1,3 @@
-# DuckEngine Known Bugs
+# DuckEngine Wiki | Known Bugs
 
-Bugs that are fixed will be removed from the list.
+Any DuckEngine related bugs that are fixed will be removed from the list.
