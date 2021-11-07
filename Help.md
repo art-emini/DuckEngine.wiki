@@ -1,4 +1,4 @@
-# DuckEngine Wiki
+# DuckEngine Wiki | Help
 
 ## Help
 
