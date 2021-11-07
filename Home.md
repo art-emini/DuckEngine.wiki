@@ -1,4 +1,4 @@
-# DuckEngine Wiki
+# DuckEngine Wiki | Home
 
 Learn, write, get help, with DuckEngine in the DuckEngine Wiki.
 
