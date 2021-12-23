@@ -4,10 +4,8 @@ Learn, write, get help, with DuckEngine in the DuckEngine Wiki.
 
 ## Pages
 
-Help - Get help with fixing bugs or just ask a question.
+Getting Started - Learn the basics
 
-Ideas - Contribute feature ideas to DuckEngine.
+## Notes
 
-Promote - Promote your games that were made with DuckEngine.
-
-Known Bugs - Any known bugs for any version of DuckEngine.
+To discuss, promote, and share ideas and information about DuckEngine, go to [DuckEngine Discussions](https://github.com/ksplatdev/DuckEngine/discussions) instead.
