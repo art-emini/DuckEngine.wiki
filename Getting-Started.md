@@ -71,7 +71,7 @@ To create a DuckEngine scene, we create a class and extend it.
 import DuckEngine, { Duck } from 'duckengine';
 
 export default class MyScene extends DuckEngine.Scene {
-    constructor(game: Duck.TypeClasses.Game.TypeClasses.Game) {
+    constructor(game: Duck.TypeClasses.Game) {
         super(
             game, // game instance
             'MyScene', // scene key
@@ -88,7 +88,7 @@ Now we will preload some assets.
 ...
 
 class MyScene extends DuckEngine.Scene {
-    constructor(game: Duck.TypeClasses.Game.TypeClasses.Game) {
+    constructor(game: Duck.TypeClasses.Game) {
         ...
     }
 
@@ -113,7 +113,7 @@ class MyScene extends DuckEngine.Scene {
     public mySprite!: Duck.TypeClasses.GameObjects.Sprite;
     public myCamera!: Duck.TypeClasses.Cameras.Camera;
 
-    constructor(game: Duck.TypeClasses.Game.TypeClasses.Game) {
+    constructor(game: Duck.TypeClasses.Game) {
         ...
     }
 
@@ -165,7 +165,7 @@ class MyScene extends DuckEngine.Scene {
     public mySprite!: Duck.TypeClasses.GameObjects.Sprite;
     public myCamera!: Duck.TypeClasses.Cameras.Camera;
 
-    constructor(game: Duck.TypeClasses.Game.TypeClasses.Game) {
+    constructor(game: Duck.TypeClasses.Game) {
         ...
     }
 
@@ -236,7 +236,7 @@ class MyScene extends DuckEngine.Scene {
     public myCamera!: Duck.TypeClasses.Cameras.Camera;
     public myInput!: Duck.TypeClasses.Input.KeyboardInput;
 
-    constructor(game: Duck.TypeClasses.Game.TypeClasses.Game) {
+    constructor(game: Duck.TypeClasses.Game) {
         ...
     }
 
@@ -304,7 +304,7 @@ class MyScene extends DuckEngine.Scene {
     public myCamera!: Duck.TypeClasses.Cameras.Camera;
     public myInput!: Duck.TypeClasses.Input.KeyboardInput;
 
-    constructor(game: Duck.TypeClasses.Game.TypeClasses.Game) {
+    constructor(game: Duck.TypeClasses.Game) {
         ...
     }
 
