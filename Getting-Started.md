@@ -1,5 +1,13 @@
 # DuckEngine Wiki | Getting Started
 
+-------------------------------
+
+**OUTDATED [v2.0.1](https://github.com/ksplatdev/DuckEngine/releases/tag/2.0.1)!! UPDATED WIKI SOON!!**
+
+**THIS TUTORIAL IS ONLY FOR v2.0.1! v2.1.0+ uses the new CanvasRenderer and Pipeline, [read more about changes here](https://github.com/ksplatdev/DuckEngine/blob/main/CHANGELOG.2.1.0.md).**
+
+----------------------------
+
 In this tutorial, you will make a DuckEngine game and basic scene with TypeScript.
 
 You will learn:
@@ -17,7 +25,7 @@ You will learn:
 ## Setup
 
 Download DuckEngine from any of [these sources](README.md#download). In this demo we will download DuckEngine from npm by
-running `npm install duckengine` or `yarn add duckengine`.
+running `npm install duckengine@2.0.1` or `yarn add duckengine@2.0.1`.
 
 Next setup a new project with a bundler such as webpack or parcel.
 
